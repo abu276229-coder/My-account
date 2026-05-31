@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حسابات مرتضى حسين الرسمية الفخمة</title>
+    <!-- أيقونات FontAwesome الفخمة -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --insta-color: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            --tiktok-color: #000000;
+            --whatsapp-color: #25D366;
+            --telegram-color: #0088cc;
+            --text-glow: 0 0 15px rgba(255, 255, 255, 0.6);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+            background: #050505;
+        }
+
+        /* تأثير علم العراق ثلاثي الأبعاد المتحرك كالأمواج الفخمة */
+        .iraq-3d-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .flag-wave {
+            flex: 1;
+            width: 120%;
+            height: 33.33vh;
+            filter: blur(50px);
+            opacity: 0.28;
+            animation: flagMovement 8s ease-in-out infinite alternate;
+        }
+        .red-wave { background: linear-gradient(90deg, #ff0000, #990000, #ff3333); }
+        .white-wave { background: linear-gradient(90deg, #ffffff, #cccccc, #ffffff); }
+        .black-wave { background: linear-gradient(90deg, #000000, #222222, #000000); }
+
+        @keyframes flagMovement {
+            0% { transform: scale(1) translateX(-5%) translateY(-2%); }
+            100% { transform: scale(1.15) translateX(5%) translateY(2%); }
+        }
+
+        /* الحاوية الزجاجية الكبرى 3D */
+        .main-container {
+            position: relative;
+            z-index: 2;
+            width: 92%;
+            max-width: 460px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 35px;
+            padding: 35px 25px;
+            text-align: center;
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.8),
+                        inset 0 0 30px rgba(255, 255, 255, 0.05);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            transition: transform 0.2s ease;
+        }
+
+        /* شاشة الوقت والتاريخ المتطورة */
+        .live-clock-panel {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 10px 15px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            transform: translateZ(40px);
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .digital-time {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-shadow: 0 0 10px var(--whatsapp-color);
+            letter-spacing: 1px;
+            font-family: monospace;
+        }
+
+        .digital-date {
+            font-size: 0.85rem;
+            color: #aaa;
+            margin-top: 4px;
+        }
+
+        /* صورة الحساب الفخمة */
+        .profile-wrapper {
+            position: relative;
+            width: 105px;
+            height: 105px;
+            margin: 0 auto 15px;
+        }
+
+        .profile-avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #222, #050505);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.8rem;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+            transform: translateZ(50px);
+        }
+
+        .allahu-akbar-badge {
+            color: #00ea76;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 5px;
+            text-shadow: 0 0 12px rgba(0, 234, 118, 0.6);
+            letter-spacing: 2px;
+            transform: translateZ(45px);
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 1.9rem;
+            margin-top: 10px;
+            font-weight: 700;
+            text-shadow: var(--text-glow);
+            transform: translateZ(40px);
+        }
+
+        .bio {
+            color: #ccc;
+            font-size: 0.95rem;
+            margin: 8px 0 30px;
+            font-weight: 300;
+            transform: translateZ(35px);
+        }
+
+        /* الروابط والأزرار الذكية */
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .social-btn {
+            display: flex;
+            align-items: center;
+            padding: 15px 22px;
+            text-decoration: none;
+            color: white;
+            font-size: 1.15rem;
+            font-weight: 600;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform: translateZ(30px);
+            position: relative;
+            cursor: pointer;
+        }
+
+        .social-btn i {
+            font-size: 1.6rem;
+            margin-left: 15px;
+            width: 30px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .social-btn span {
+            flex-grow: 1;
+            text-align: right;
+        }
+
+        /* تأثير التوهج الفوري عند التمرير للروابط العميقة */
+        .instagram:hover {
+            background: var(--insta-color);
+            border-color: transparent;
+            box-shadow: 0 12px 30px rgba(218, 37, 67, 0.45);
+            transform: scale(1.04) translateZ(45px);
+        }
+
+        .tiktok:hover {
+            background: var(--tiktok-color);
+            border-color: #00f2fe;
+            box-shadow: 0 12px 30px rgba(0, 242, 254, 0.35), -5px -5px 15px rgba(254, 44, 85, 0.35);
+            transform: scale(1.04) translateZ(45px);
+        }
+
+        .telegram:hover {
+            background: var(--telegram-color);
+            border-color: transparent;
+            box-shadow: 0 12px 30px rgba(0, 136, 204, 0.5);
+            transform: scale(1.04) translateZ(45px);
+        }
+
+        .whatsapp:hover {
+            background: var(--whatsapp-color);
+            border-color: transparent;
+            box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+            transform: scale(1.04) translateZ(45px);
+        }
+
+        .social-btn:hover i {
+            transform: scale(1.25) rotate(-8deg);
+        }
+
+        .footer-credit {
+            margin-top: 35px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.25);
+            transform: translateZ(20px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- خلفية علم العراق المتماوجة والمضيئة ثلاثية الأبعاد -->
+    <div class="iraq-3d-bg">
+        <div class="flag-wave red-wave"></div>
+        <div class="flag-wave white-wave"></div>
+        <div class="flag-wave black-wave"></div>
+    </div>
+
+    <!-- كارت الواجهة 3D الفخم -->
+    <div class="main-container" id="card">
+        
+        <!-- لوحة الوقت والتاريخ الحية المتطورة -->
+        <div class="live-clock-panel">
+            <div class="digital-time" id="clock">00:00:00 م</div>
+            <div class="digital-date" id="date">الأقسام الحالية والتاريخ</div>
+        </div>
+
+        <div class="profile-wrapper">
+            <div class="profile-avatar">🧑‍💻</div>
+        </div>
+        
+        <h1>مرتضى حسين</h1>
+        <div class="allahu-akbar-badge">الله ☪️ أكبر</div>
+        <div class="bio">اضغط على أي منصة للدخول إلى حسابي الرسمي فوراً:</div>
+
+        <!-- أزرار الروابط الذكية السريعة -->
+        <div class="links-wrapper">
+            
+            <!-- إنستغرام -->
+            <a href="https://instagram.com/_u/scp_20004" target="_blank" class="social-btn instagram">
+                <i class="fa-brands fa-instagram"></i>
+                <span>إنستغرام | Instagram</span>
+            </a>
+
+            <!-- تيك توك الفوري (تم الإصلاح الجذري باستخدام الرابط الذكي المباشر لفتح التطبيق فورا) -->
+            <a href="https://www.tiktok.com/@65.d2" target="_blank" class="social-btn tiktok">
+                <i class="fa-brands fa-tiktok"></i>
+                <span>تيك توك | TikTok</span>
+            </a>
+
+            <!-- تليجرام -->
+            <a href="tg://resolve?domain=i1g16" class="social-btn telegram">
+                <i class="fa-brands fa-telegram"></i>
+                <span>تليجرام | Telegram</span>
+            </a>
+
+            <!-- واتساب -->
+            <a href="whatsapp://send?phone=9647722424375" class="social-btn whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>واتساب | WhatsApp</span>
+            </a>
+
+        </div>
+
+        <div class="footer-credit">تطوير فخم خاص بمرتضى حسين © 2026</div>
+    </div>
+
+    <script>
+        // كود تشغيل الساعة الذكية والتاريخ باللغة العربية بالتوقيت المباشر
+        function updateClock() {
+            const now = new Date();
+            let optionsTime = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+            document.getElementById('clock').textContent = now.toLocaleTimeString('ar-IQ', optionsTime);
+            
+            let optionsDate = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('date').textContent = now.toLocaleDateString('ar-IQ', optionsDate);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        /* تأثير حركة الـ 3D عند تحريك الماوس أو لمس الشاشة */
+        const card = document.getElementById('card');
+        
+        document.addEventListener('mousemove', (e) => {
+            let xAxis = (window.innerWidth / 2 - e.pageX) / 20;
+            let yAxis = (window.innerHeight / 2 - e.pageY) / 20;
+            card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+        });
+
+        document.addEventListener('mouseleave', () => {
+            card.style.transition = 'transform 0.4s ease';
+            card.style.transform = 'rotateY(0deg) rotateX(0deg)';
+        });
+    </script>
+</body>
+</html>
